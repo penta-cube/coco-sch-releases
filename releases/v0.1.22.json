@@ -1,0 +1,41 @@
+{
+  "version": "v0.1.22",
+  "source_repository": "penta-cube/coco-sch",
+  "source_sha": "db55d862a28e29794c5af37850ba1774b3b88a3c",
+  "schematic_model_sha": "89fc81dbf559d798d18894f2cf5ef98bfda961f9",
+  "source_ref": "main",
+  "platforms": [
+    "windows-x64"
+  ],
+  "validation": "cargo test --locked; cargo build --release --locked; CLI --help",
+  "test_counts": [
+    [
+      "304",
+      "0",
+      "3"
+    ],
+    [
+      "3",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "1"
+    ]
+  ],
+  "assets": [
+    {
+      "name": "coco-sch.exe",
+      "bytes": 10140672,
+      "sha256": "47cb3ed35af8806de6f8ca18951081411fd1fec1c6909c7cfd42914a6febdfc5"
+    }
+  ],
+  "runtime_repository_sha": "989963b67e0323875dab5d671c0946925926a7c5"
+}
